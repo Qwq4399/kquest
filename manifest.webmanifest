@@ -1,0 +1,17 @@
+{
+  "name": "Korean Quest · 韩语闯关",
+  "short_name": "韩语闯关",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f7f6f2",
+  "theme_color": "#f7f6f2",
+  "description": "用闯关方式练习旅行与海外生活韩语。",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
